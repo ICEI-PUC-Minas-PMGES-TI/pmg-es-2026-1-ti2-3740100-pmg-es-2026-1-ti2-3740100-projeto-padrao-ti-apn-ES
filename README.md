@@ -1,21 +1,22 @@
-# Nome do projeto
+# CtrlFleet
 
-Escreva um ou dois parágrafos resumindo o objetivo do seu projeto.
+Sistema web desenvolvido para centralizar e automatizar a gestão de frotas de veículos em órgãos públicos, substituindo métodos manuais e planilhas por uma solução informatizada. O projeto visa resolver problemas como falta de controle de manutenções, uso não autorizado de veículos, dificuldades em auditorias e ausência de rastreabilidade de quilometragem e consumo de combustível.
+A plataforma contempla quatro processos principais: cadastro e gestão de veículos (dados técnicos, documentação e status operacional), registro de uso (motorista, destino, horários e quilometragem), controle de manutenções preventivas e corretivas com alertas automáticos, e controle de abastecimento com monitoramento de consumo e geração de relatórios. O sistema é destinado a gestores de frota, motoristas, setores administrativos e financeiros, além de órgãos de controle externo.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-* Nome completo do aluno 6
+* Alexia Fernanda Alves de Andrade
+* Guilherme Augusto Martins de Carvalho
+* Ítalo Eduardo Carneiro da Silva
+* João Victor Vial Leite Soares
+* Lucas Maia Marques Pinheiro
+* Rafael Galileu Thales Oliveira
 
 ## Professor
 
-* Nome completo do professor 1
-* Nome completo do professor 2
-* Nome completo do professor 3
+* Lucca Soares de Paiva Lacerda
+* Michelle Hanne Soares de Andrade
+* Luiz Carlos da Silva
 
 ## Instruções de utilização
 
