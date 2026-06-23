@@ -1,27 +1,21 @@
-# TITULO DO PROJETO
+# Ctrl Fleet
 
 
-**Nome completo do Aluno 1, email do aluno 1**
-
-**Nome completo do Aluno 2, email do aluno 2**
-
-**Nome completo do Aluno 3, email do aluno 3**
-
-**Nome completo do Aluno 4, email do aluno 4**
-
-**Nome completo do Aluno 5, email do aluno 5**
-
-**Nome completo do Aluno 6, email do aluno 6**
+* Alexia Fernanda Alves de Andrade
+* Guilherme Augusto Martins de Carvalho
+* Ítalo Eduardo Carneiro da Silva
+* João Victor Vial Leite Soares
+* Lucas Maia Marques Pinheiro
+* Rafael Galileu Thales Oliveira
 
 ---
 
 Professores:
 
-** Prof. Nome do Prof 1 **
 
-** Prof. Nome do Prof 2 **
-
-** Prof. Nome do Prof 3 **
+* Lucca Soares de Paiva Lacerda
+* Michelle Hanne Soares de Andrade
+* Luiz Carlos da Silva
 
 ---
 
@@ -31,67 +25,71 @@ _Instituto de Informática e Ciências Exatas – Pontifícia Universidade Cató
 
 ---
 
-_**Resumo**. Escrever aqui o resumo. O resumo deve contextualizar rapidamente o trabalho, descrever seu objetivo e, ao final, 
-mostrar algum resultado relevante do trabalho (até 10 linhas)._
+**Resumo**
+
+A gestão de frotas em órgãos públicos ainda é realizada, em muitos casos, por meio de métodos manuais e planilhas eletrônicas pouco estruturadas, o que compromete a eficiência operacional e a transparência no uso dos recursos públicos. Este trabalho propõe o desenvolvimento de um sistema web para controle, monitoramento e gestão de frotas de veículos públicos, contemplando processos como cadastro de veículos e motoristas, registro de uso, controle de manutenções e abastecimento. Como resultado, espera-se uma plataforma funcional que centralize informações, automatize alertas e gere relatórios gerenciais, contribuindo para uma administração pública mais eficiente, rastreável e transparente.
 
 ---
 
 
 ## 1. Introdução
 
-_Apresente uma frase introdutória definindo o que será apresentado._
+Este trabalho apresenta o desenvolvimento de um Sistema Web de Gestão de Frota Pública, voltado à digitalização e automação dos processos administrativos relacionados ao controle de veículos em órgãos governamentais.
 
 ### 1.1 Contextualização
 
-_Na **contextualização**, o aluno deve dizer do que se trata o trabalho, em que área ou contexto se insere.
-A **contextualização** deve ser desenvolvida de algo mais genérico para algo mais específico. 
-A citação de pesquisas quantitativas é bem aceita aqui (corretamente referenciadas)._
+A administração pública depende de frotas de veículos para a execução de diversas atividades essenciais, como transporte institucional, fiscalização, manutenção urbana e serviços administrativos em geral. A gestão adequada desses recursos exige controle rigoroso sobre utilização, manutenção, documentação e custos operacionais. No entanto, grande parte dos órgãos públicos brasileiros — prefeituras, secretarias, universidades e autarquias — ainda recorre a métodos manuais ou planilhas eletrônicas pouco estruturadas para realizar esse controle, o que resulta em baixa rastreabilidade, dificuldade de auditoria e maior suscetibilidade a erros e irregularidades.
+
 
 ### 1.2 Problema
 
-_Em seguida o aluno deve caminhar a contextualização para descrever o **problema** que o trabalho trata. 
-O **problema** pode ser algo vivido em uma empresa específica. Neste caso, o aluno deve rapidamente apresentar 
-o cenário de problema da empresa. A empresa só deve ser citada explicitamente se o aluno tiver autorização 
-para tal._
+A ausência de um sistema informatizado adequado para a gestão de frotas públicas gera uma série de problemas operacionais e administrativos. Entre eles destacam-se: a falta de controle sistemático sobre manutenções preventivas e corretivas, o uso indevido ou não autorizado de veículos oficiais, a ausência de rastreabilidade da quilometragem e do consumo de combustível, e a dificuldade de prestação de contas perante órgãos de controle externo, como os tribunais de contas. Esse cenário compromete a eficiência da administração pública e pode gerar desperdício de recursos financeiros, além de riscos administrativos e legais para os gestores responsáveis.
+
 
 ### 1.3 Objetivo geral
 
-_O aluno deve escrever um pequeno parágrafo ou frase com o **objetivo geral** do trabalho. 
-O objetivo deve ser bem direto, específico e definido com verbos de ação (elaborar, propor, avaliar, comparar, desenvolver, etc.). No caso específico deste projeto, o objetivo deste trabalho é desenvolver um sistema para automação de processos para um problema específico._
+Desenvolver um sistema web para controle, monitoramento e gestão eficiente da frota de veículos de órgãos públicos, centralizando informações, automatizando processos administrativos e apoiando a tomada de decisão gerencial.
+
 
 #### 1.3.1 Objetivos específicos
 
-_Apresente também alguns (pelo menos 4) **objetivos específicos** dependendo de onde você vai querer 
-concentrar sua prática investigativa, ou como você irá aprofundar seu trabalho._
+*Implementar o cadastro detalhado de veículos, contemplando informações como placa, modelo, ano de fabricação, secretaria vinculada, status de operação e documentação obrigatória (IPVA, seguro e licenciamento).
+*Permitir o cadastro de motoristas e o registro de cada utilização de veículo, incluindo responsável, destino, data, horário e quilometragem inicial e final.
+*Desenvolver o módulo de controle de manutenções preventivas e corretivas, com registro de ocorrências, histórico por veículo e geração de alertas automáticos baseados em periodicidade ou quilometragem.
+*Implementar o controle de abastecimentos, possibilitando o monitoramento do consumo de combustível e a geração de relatórios analíticos de custos e desempenho da frota.
+Gerar relatórios gerenciais que subsidiem auditorias, prestações de contas e o planejamento estratégico do uso da frota.
 
 ### 1.4 Justificativas
 
-_Mostre também as **justificativas** para o 
-desenvolvimento do seu trabalho e, caso deseje, destaque alguma contribuição do trabalho._
+A implantação de um sistema informatizado de gestão de frota pública justifica-se pela necessidade de maior controle, segurança e transparência na utilização dos veículos oficiais. A digitalização desses processos contribui diretamente para a redução de custos com manutenções emergenciais, o melhor planejamento do uso dos veículos e o fortalecimento do controle documental. Além disso, o sistema facilita auditorias e processos de prestação de contas, aumentando a confiabilidade das informações e promovendo uma gestão pública mais responsável. Do ponto de vista acadêmico, o projeto representa a aplicação prática de conceitos de engenharia de software, modelagem de processos de negócio e desenvolvimento web em um contexto de relevância social.
+
 
 ## 2. Participantes do processo
 
-_Apresente aqui os perfis dos usuários-chave do sistema. Diversas são as informações que podem ser relevantes para a definição dos perfis dos usuários, tais como idade, gênero, aspectos culturais, nível de educação, entre outros. A pesquisa de mercado pode ser uma ferramenta poderosa para se identificar e caracterizar os perfis de usuários. Apresente claramente o papel a ser desempenhado por cada usuário._
+- **Gestor de frota —** Principal perfil operacional e decisório. É o servidor responsável pela gestão do ciclo de vida dos veículos. Utiliza o sistema para cadastrar a frota, autorizar manutenções e monitorar indicadores de desempenho. Requer uma interface analítica, com acesso centralizado a alertas de vencimentos e relatórios gerenciais para suporte à tomada de decisão.
+- **Motorista —** Usuário operacional responsável pela condução e zelo pelos veículos. Sua interação com o sistema foca no registro de ocorrências e na solicitação de manutenções corretivas, enviando descrições detalhadas e evidências fotográficas. Exige uma interface extremamente simplificada e intuitiva, adequada a diferentes níveis de familiaridade tecnológica.
+- **Setor administrativo —** Atua exclusivamente na camada de governança e conformidade do sistema. É responsável pelo cadastro dos perfis e pela validação técnica da documentação inserida. Sua função é garantir que apenas gestores autorizados tomem decisões e que os documentos dos veículos estejam em conformidade legal antes de sua liberação
+- **Solicitante de veículo —** Servidor que demanda deslocamentos para atividades institucionais (vistorias, serviços externos, etc.). Utiliza o sistema para realizar reservas, informando destino e período. Seu foco é a agilidade no preenchimento e a transparência no acompanhamento do status de aprovação do seu pedido.
 
 ## 3. Modelagem do processo de negócio
 
 ### 3.1. Análise da situação atual
 
-_Apresente uma descrição textual de como os sistemas atuais resolvem o problema que seu projeto se propõe a resolver. Caso sua proposta seja inovadora e não existam processos claramente definidos, **apresente como as tarefas que o seu sistema pretende implementar são executadas atualmente**, mesmo que não se utilize tecnologia computacional._
+Atualmente, a gestão de frotas públicas é feita, em muitos casos, por meio de controles manuais ou planilhas eletrônicas. Essas soluções são pouco organizadas e não integradas, o que dificulta o acesso e a confiabilidade das informações. O controle de uso dos veículos, manutenções, abastecimentos e documentação geralmente é feito de forma separada e manual, aumentando as chances de erros, perda de dados e falta de atualização. Além disso, não há um acompanhamento eficiente das manutenções, que muitas vezes ocorrem apenas quando surgem problemas. Essas limitações dificultam a tomada de decisão, o controle dos recursos e a realização de auditorias, comprometendo a eficiência e a transparência da gestão.
 
 ### 3.2. Descrição geral da proposta de solução
 
-_Apresente aqui uma descrição da sua proposta abordando seus limites e suas ligações com as estratégias do negócio e os objetivos geral e específicos do projeto. Apresente aqui as oportunidades de melhorias._
+A proposta é desenvolver um sistema web para centralizar e automatizar a gestão da frota pública. O sistema permitirá o cadastro de veículos e motoristas, registro de uso, controle de abastecimentos, acompanhamento de manutenções e monitoramento da documentação, além da geração de relatórios e alertas automáticos. Como limitação, o sistema depende do correto preenchimento dos dados pelos usuários e, inicialmente, não terá integração com outros sistemas externos. A solução busca melhorar a organização das informações, reduzir erros e apoiar a tomada de decisão. Entre os principais benefícios estão a redução de custos, maior controle da frota, melhor planejamento de manutenções e mais facilidade em auditorias e prestação de contas.
 
 ### 3.3. Modelagem dos processos
 
-[PROCESSO 1 - Nome do Processo](processo-1-nome-do-processo.md "Detalhamento do Processo 1.")
+[PROCESSO 1 - Gestão de frotas](processo-1-gestao-de-frotas.md "Detalhamento do Processo 1.")
 
-[PROCESSO 2 - Nome do Processo](processo-2-nome-do-processo.md "Detalhamento do Processo 2.")
+[PROCESSO 2 - Gestão de pessoas](processo-2-gestao-de-pessoas.md "Detalhamento do Processo 2.")
 
-[PROCESSO 3 - Nome do Processo](processo-3-nome-do-processo.md "Detalhamento do Processo 3.")
+[PROCESSO 3 - Gestão de manutenção](processo-3-gestao-de-manutencao.md "Detalhamento do Processo 3.")
 
-[PROCESSO 4 - Nome do Processo](processo-4-nome-do-processo.md "Detalhamento do Processo 4.")
+[PROCESSO 4 - Gestão de reservas](processo-4-gestao-de-reserva.md "Detalhamento do Processo 4.")
 
 ## 4. Projeto da solução
 
