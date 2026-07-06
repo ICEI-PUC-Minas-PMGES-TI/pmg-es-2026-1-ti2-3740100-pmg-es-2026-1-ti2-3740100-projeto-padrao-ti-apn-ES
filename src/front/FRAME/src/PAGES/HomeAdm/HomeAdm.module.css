@@ -1,0 +1,341 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--ft-bg);
+  color: var(--ft-text);
+  font-family: var(--ft-font-sans);
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: var(--ft-page-padding);
+  overflow-y: auto;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ft-space-4);
+  margin-bottom: var(--ft-space-8);
+}
+
+.pageTitle {
+  margin: 0;
+  color: var(--ft-text);
+  font-family: var(--ft-font-display);
+  font-size: var(--ft-font-size-xl);
+  font-weight: 800;
+}
+
+.btnEscalas {
+  min-height: var(--ft-button-height);
+  padding: 0 var(--ft-space-5);
+  color: var(--ft-on-accent);
+  background: var(--ft-accent);
+  border: 1px solid var(--ft-accent);
+  border-radius: var(--ft-radius-md);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 800;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.btnEscalas:hover {
+  background: var(--ft-accent-strong);
+  transform: translateY(-1px);
+}
+
+.indicadorCard,
+.card,
+.modal {
+  background: var(--ft-surface);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-lg);
+  box-shadow: var(--ft-shadow-xs);
+}
+
+.indicadorCard {
+  padding: var(--ft-card-padding);
+  margin-bottom: var(--ft-space-6);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: var(--ft-space-5);
+  align-items: center;
+}
+
+.indicadorIcone {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--ft-radius-md);
+  background: var(--ft-accent-soft);
+  color: var(--ft-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.indicadorConteudo {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-1);
+}
+
+.indicadorRotulo,
+.metaLabel,
+.servicosLabel {
+  color: var(--ft-muted);
+  font-size: var(--ft-font-size-xs);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.indicadorValor {
+  color: var(--ft-text);
+  font-size: var(--ft-font-size-3xl);
+  line-height: 1;
+}
+
+.indicadorDescricao {
+  margin: 0;
+  color: var(--ft-muted);
+  font-size: var(--ft-font-size-sm);
+}
+
+.indicadorResumo {
+  display: flex;
+  gap: var(--ft-space-3);
+}
+
+.indicadorResumo span {
+  min-width: 96px;
+  padding: var(--ft-space-3);
+  color: var(--ft-muted);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-1);
+}
+
+.indicadorResumo strong {
+  color: var(--ft-text);
+  font-size: var(--ft-font-size-lg);
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-4);
+}
+
+.card {
+  padding: var(--ft-card-padding);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-4);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  box-shadow: var(--ft-shadow-sm);
+  transform: translateY(-1px);
+}
+
+.cardAceita {
+  border-left: 4px solid var(--ft-success);
+}
+
+.cardHeader,
+.cardFooter,
+.cardMeta,
+.precosArea {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ft-space-4);
+}
+
+.cardHeader,
+.cardFooter {
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.cardInfo,
+.servicosArea {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-1);
+}
+
+.cardTitulo {
+  margin: 0;
+  color: var(--ft-text);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 800;
+}
+
+.cardLocal,
+.servicoSeparador {
+  color: var(--ft-muted);
+  font-size: var(--ft-font-size-xs);
+}
+
+.metaItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ft-space-2);
+}
+
+.metaIcon {
+  color: var(--ft-muted);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.metaValor,
+.destaque,
+.servicoTag {
+  color: var(--ft-text);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 700;
+}
+
+.servicosTags {
+  display: flex;
+  align-items: center;
+  gap: var(--ft-space-1);
+  flex-wrap: wrap;
+}
+
+.acoes {
+  display: flex;
+  gap: var(--ft-space-2);
+  flex-wrap: wrap;
+}
+
+.btn,
+.btnAceitar,
+.btnRecusar {
+  min-height: var(--ft-button-height);
+  padding: 0 var(--ft-space-5);
+  border-radius: var(--ft-radius-md);
+  border: 1px solid transparent;
+  font-size: var(--ft-font-size-sm);
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ft-space-2);
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover,
+.btnAceitar:hover,
+.btnRecusar:hover {
+  transform: translateY(-1px);
+}
+
+.btnAceitar {
+  background: var(--ft-accent);
+  border-color: var(--ft-accent);
+  color: var(--ft-on-accent);
+}
+
+.btnRecusar {
+  background: var(--ft-surface-soft);
+  border-color: var(--ft-border);
+  color: var(--ft-text);
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--ft-space-6);
+  z-index: 999;
+}
+
+.modal {
+  width: min(420px, 100%);
+  padding: var(--ft-card-padding);
+  box-shadow: var(--ft-shadow-lg);
+}
+
+.modal h2 {
+  margin: 0 0 var(--ft-space-5);
+  color: var(--ft-text);
+  font-size: var(--ft-font-size-xl);
+}
+
+.inputOrcamento {
+  width: 100%;
+  min-height: var(--ft-input-height);
+  padding: 0 var(--ft-space-4);
+  color: var(--ft-text);
+  background: var(--ft-surface-muted);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-md);
+  font-size: var(--ft-font-size-sm);
+  outline: none;
+}
+
+.inputOrcamento:focus {
+  border-color: var(--ft-accent);
+}
+
+.modalButtons {
+  margin-top: var(--ft-space-5);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--ft-space-3);
+}
+
+@media (max-width: 767px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .main {
+    width: 100%;
+    padding: var(--ft-page-padding);
+  }
+
+  .topBar,
+  .cardHeader,
+  .cardFooter,
+  .cardMeta,
+  .precosArea,
+  .indicadorResumo {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btnEscalas,
+  .acoes,
+  .btn,
+  .btnAceitar,
+  .btnRecusar,
+  .modalButtons button {
+    width: 100%;
+  }
+
+  .indicadorCard {
+    grid-template-columns: 1fr;
+  }
+
+  .modal {
+    width: calc(100vw - 32px);
+  }
+
+  .modalButtons {
+    flex-direction: column;
+  }
+}

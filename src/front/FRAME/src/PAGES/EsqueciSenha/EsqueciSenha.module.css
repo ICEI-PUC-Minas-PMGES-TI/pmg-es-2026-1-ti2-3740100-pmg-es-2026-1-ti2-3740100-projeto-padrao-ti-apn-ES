@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@600;700&display=swap');
+
+.pagina {
+  min-height: 100vh;
+  padding: var(--ft-page-padding);
+  background: var(--ft-bg);
+  color: var(--ft-text);
+  font-family: var(--ft-font-sans);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: var(--ft-space-6);
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logoFrame,
+.logoTech {
+  font-family: var(--ft-font-display);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.logoFrame {
+  color: var(--ft-text);
+}
+
+.logoTech {
+  color: var(--ft-accent);
+}
+
+.centro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartao {
+  width: min(100%, 440px);
+  padding: clamp(28px, 4vw, 40px);
+  background: var(--ft-surface);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-xl);
+  box-shadow: var(--ft-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-4);
+}
+
+.tituloCartao {
+  margin: 0;
+  color: var(--ft-text);
+  font-family: var(--ft-font-display);
+  font-size: var(--ft-font-size-xl);
+  font-weight: 800;
+  line-height: var(--ft-line-tight);
+}
+
+.subCartao,
+.voltarLogin {
+  color: var(--ft-muted);
+  font-size: var(--ft-font-size-sm);
+}
+
+.subCartao {
+  margin: 0;
+}
+
+.info {
+  margin: 0;
+  padding: var(--ft-space-3) var(--ft-space-4);
+  color: var(--ft-accent);
+  background: var(--ft-accent-soft);
+  border: 1px solid rgba(226, 107, 69, 0.24);
+  border-radius: var(--ft-radius-md);
+  font-size: var(--ft-font-size-sm);
+  overflow-wrap: anywhere;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-2);
+}
+
+.labelCampo {
+  color: var(--ft-text-soft);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 700;
+}
+
+.input {
+  min-height: var(--ft-input-height);
+  padding: 0 var(--ft-space-4);
+  color: var(--ft-text);
+  background: var(--ft-surface-muted);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-md);
+  font-size: var(--ft-font-size-sm);
+  outline: none;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.input:focus {
+  border-color: var(--ft-accent);
+  background: var(--ft-surface);
+}
+
+.erro {
+  margin: 0;
+  color: var(--ft-danger);
+  font-size: var(--ft-font-size-sm);
+}
+
+.botaoPrincipal {
+  width: 100%;
+  min-height: var(--ft-button-height);
+  padding: 0 var(--ft-space-5);
+  color: var(--ft-on-accent);
+  background: var(--ft-accent);
+  border: 1px solid var(--ft-accent);
+  border-radius: var(--ft-radius-md);
+  font-family: inherit;
+  font-size: var(--ft-font-size-sm);
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s, border-color 0.15s, opacity 0.15s;
+}
+
+.botaoPrincipal:hover {
+  background: var(--ft-accent-strong);
+  border-color: var(--ft-accent-strong);
+}
+
+.botaoPrincipal:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.voltarLogin {
+  text-align: center;
+}
+
+.link {
+  color: var(--ft-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .pagina {
+    padding: var(--ft-page-padding);
+  }
+
+  .logo {
+    align-items: center;
+  }
+
+  .centro {
+    align-items: flex-start;
+  }
+
+  .cartao {
+    padding: var(--ft-card-padding);
+  }
+}

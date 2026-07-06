@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@600;700&display=swap');
+
+.pagina {
+  min-height: 100vh;
+  background: var(--ft-bg);
+  color: var(--ft-text);
+  font-family: var(--ft-font-sans);
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+/* --- Barra Superior Atualizada --- */
+.barraSuperior {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* Alinha o conteúdo à esquerda */
+  padding: 0 var(--ft-page-padding);
+  background: var(--ft-surface);
+  border-bottom: 1px solid var(--ft-border);
+  min-height: var(--ft-header-size, 80px); /* Garante uma altura consistente */
+}
+
+/* Container para agrupar o botão e as logos lado a lado */
+.esquerdaBarra {
+  display: flex;
+  align-items: center;
+  gap: var(--ft-space-4); /* Espaçamento ideal entre o botão de voltar e a logo */
+}
+
+/* Estilização do Botão de Voltar */
+.botaoVoltar {
+  display: flex;
+  align-items: center;
+  gap: var(--ft-space-2);
+  color: var(--ft-muted);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 600;
+  text-decoration: none;
+  padding: var(--ft-space-2) var(--ft-space-3);
+  border-radius: var(--ft-radius-md);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.botaoVoltar:hover {
+  background: var(--ft-surface-muted);
+  color: var(--ft-text);
+}
+
+.setaVoltar {
+  font-size: 1.1rem;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  margin-top: 0;
+}
+
+.logoImage {
+  height: 92px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* --- Gerenciamento das Imagens da Logo --- */
+.logoClara {
+  display: block;
+}
+
+.logoEscura {
+  display: none;
+}
+
+/* Alternância global para o Modo Escuro */
+:global(.dark) .logoClara,
+:global(.dark-theme) .logoClara,
+:global([data-theme="dark"]) .logoClara {
+  display: none;
+}
+
+:global(.dark) .logoEscura,
+:global(.dark-theme) .logoEscura,
+:global([data-theme="dark"]) .logoEscura {
+  display: block;
+}
+
+.centro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--ft-page-padding);
+}
+
+.cartao {
+  width: min(100%, 560px);
+  padding: clamp(28px, 4vw, 48px);
+  background: var(--ft-surface);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-xl);
+  box-shadow: var(--ft-shadow);
+}
+
+.tituloCartao {
+  margin: 0 0 var(--ft-space-2);
+  color: var(--ft-text);
+  font-family: var(--ft-font-display);
+  font-size: var(--ft-font-size-2xl);
+  font-weight: 700;
+  line-height: var(--ft-line-tight);
+  text-align: center;
+}
+
+.subCartao {
+  margin: 0 0 var(--ft-space-8);
+  color: var(--ft-muted);
+  font-size: var(--ft-font-size-sm);
+  text-align: center;
+}
+
+.link {
+  color: var(--ft-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.labelSecao {
+  margin: 0 0 var(--ft-space-3);
+  color: var(--ft-accent);
+  font-size: var(--ft-font-size-xs);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.tiposConta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--ft-space-3);
+  padding: var(--ft-space-3);
+  margin-bottom: var(--ft-space-8);
+  background: var(--ft-surface-muted);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-lg);
+}
+
+.botaoTipo {
+  min-height: 96px;
+  padding: var(--ft-space-4) var(--ft-space-3);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--ft-radius-md);
+  color: var(--ft-text);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ft-space-2);
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.botaoTipo:hover,
+.botaoTipoAtivo {
+  background: var(--ft-accent-soft);
+  border-color: var(--ft-accent);
+}
+
+.iconeTipo {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.labelTipo {
+  color: var(--ft-text);
+  font-size: var(--ft-font-size-xs);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.subTipo {
+  color: var(--ft-muted);
+  font-size: var(--ft-font-size-xs);
+}
+
+.campo {
+  margin-bottom: var(--ft-space-4);
+}
+
+.labelCampo {
+  display: block;
+  margin-bottom: var(--ft-space-2);
+  color: var(--ft-text-soft);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 700;
+}
+
+.input {
+  width: 100%;
+  min-height: var(--ft-input-height);
+  padding: 0 var(--ft-space-4);
+  color: var(--ft-text);
+  background: var(--ft-surface-muted);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-md);
+  font-size: var(--ft-font-size-sm);
+}
+
+.input:focus {
+  border-color: var(--ft-accent);
+}
+
+.esqueci {
+  margin: 0 0 var(--ft-space-5);
+  font-size: var(--ft-font-size-sm);
+  text-align: right;
+}
+
+.botaoPrincipal,
+.botaoGoogle {
+  width: 100%;
+  min-height: var(--ft-button-height);
+  border-radius: var(--ft-radius-md);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.botaoPrincipal {
+  margin-bottom: var(--ft-space-3);
+  color: var(--ft-on-accent);
+  background: var(--ft-accent);
+  border: 1px solid var(--ft-accent);
+}
+
+.botaoPrincipal:hover {
+  background: var(--ft-accent-strong);
+  border-color: var(--ft-accent-strong);
+}
+
+.botaoGoogle {
+  color: var(--ft-text);
+  background: var(--ft-surface);
+  border: 1px solid var(--ft-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ft-space-2);
+}
+
+.botaoGoogle:hover {
+  background: var(--ft-surface-soft);
+}
+
+.msgErro {
+  margin: 0 0 var(--ft-space-4);
+  padding: var(--ft-space-3) var(--ft-space-4);
+  color: var(--ft-danger);
+  background: rgba(220, 38, 38, 0.1);
+  border: 1px solid rgba(220, 38, 38, 0.22);
+  border-radius: var(--ft-radius-md);
+  font-size: var(--ft-font-size-sm);
+}
+
+/* --- Responsividade Atualizada --- */
+@media (max-width: 767px) {
+  .barraSuperior {
+    padding: var(--ft-space-3) var(--ft-page-padding);
+    min-height: auto;
+  }
+
+  .esquerdaBarra {
+    flex-direction: column-reverse; /* Ajusta o fluxo para empilhar verticalmente em telas pequenas */
+    align-items: flex-start;
+    gap: var(--ft-space-2);
+    width: 100%;
+  }
+
+  .logoContainer {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .centro {
+    align-items: flex-start;
+  }
+
+  .cartao {
+    padding: var(--ft-card-padding);
+  }
+
+  .tituloCartao {
+    font-size: var(--ft-font-size-xl);
+  }
+
+  .tiposConta {
+    grid-template-columns: 1fr;
+  }
+
+  .botaoTipo {
+    min-height: 64px;
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .iconeTipo {
+    width: 32px;
+    text-align: center;
+  }
+}

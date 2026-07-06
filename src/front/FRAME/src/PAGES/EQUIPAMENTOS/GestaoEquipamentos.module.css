@@ -1,0 +1,478 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--ft-bg);
+  color: var(--ft-text);
+  font-family: var(--ft-font-sans);
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: var(--ft-page-padding);
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--ft-space-5);
+  margin-bottom: var(--ft-space-6);
+}
+
+.titulo {
+  margin: 0 0 var(--ft-space-2);
+  color: var(--ft-text);
+  font-family: var(--ft-font-display);
+  font-size: var(--ft-font-size-2xl);
+  font-weight: 800;
+  line-height: var(--ft-line-tight);
+}
+
+.subtitulo {
+  margin: 0;
+  color: var(--ft-muted);
+  font-size: var(--ft-font-size-sm);
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: minmax(320px, 380px) minmax(0, 1fr);
+  gap: var(--ft-space-6);
+}
+
+.card,
+.modalCalendario,
+.modalIndicador {
+  background: var(--ft-surface);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-xl);
+  box-shadow: var(--ft-shadow-xs);
+}
+
+.card {
+  padding: var(--ft-card-padding);
+}
+
+.card h2,
+.modalTopo h2,
+.agendaLista h3 {
+  margin: 0;
+  color: var(--ft-text);
+  font-size: var(--ft-font-size-lg);
+  font-weight: 800;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-4);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-2);
+}
+
+.campo label,
+.legenda,
+.calendarioGradeSemana strong {
+  color: var(--ft-text-soft);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 800;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  color: var(--ft-text);
+  background: var(--ft-surface-muted);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-md);
+  font-size: var(--ft-font-size-sm);
+  outline: none;
+}
+
+.input,
+.select {
+  min-height: var(--ft-input-height);
+  padding: 0 var(--ft-space-4);
+}
+
+.textarea {
+  min-height: 88px;
+  padding: var(--ft-space-3) var(--ft-space-4);
+  resize: vertical;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: var(--ft-accent);
+}
+
+.botaoPrincipal,
+.botaoSecundario,
+.botaoPerigo,
+.botaoCalendario,
+.botaoIndicador,
+.botaoFechar,
+.controleMes button {
+  min-height: var(--ft-button-height);
+  padding: 0 var(--ft-space-4);
+  border-radius: var(--ft-radius-md);
+  font-weight: 800;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.botaoPrincipal,
+.botaoIndicador {
+  background: var(--ft-accent);
+  border-color: var(--ft-accent);
+  color: var(--ft-on-accent);
+}
+
+.botaoSecundario,
+.botaoCalendario,
+.controleMes button {
+  background: var(--ft-surface-soft);
+  border-color: var(--ft-border);
+  color: var(--ft-text);
+}
+
+.botaoPerigo,
+.botaoFechar {
+  background: rgba(220, 38, 38, 0.12);
+  border-color: rgba(220, 38, 38, 0.24);
+  color: var(--ft-danger);
+}
+
+.botaoPrincipal:hover,
+.botaoSecundario:hover,
+.botaoPerigo:hover,
+.botaoCalendario:hover,
+.botaoIndicador:hover,
+.botaoFechar:hover,
+.controleMes button:hover {
+  transform: translateY(-1px);
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--ft-space-4);
+}
+
+.equipamento,
+.associacaoItem,
+.agendaItem {
+  background: var(--ft-surface-muted);
+  border: 1px solid var(--ft-border);
+  border-radius: var(--ft-radius-lg);
+}
+
+.equipamento {
+  padding: var(--ft-space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-3);
+}
+
+.equipamentoTopo,
+.associacaoItem,
+.agendaItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--ft-space-3);
+}
+
+.equipamento h3 {
+  margin: 0;
+  color: var(--ft-text);
+  font-size: var(--ft-font-size-md);
+  font-weight: 800;
+}
+
+.info {
+  margin: 0;
+  color: var(--ft-muted);
+  font-size: var(--ft-font-size-sm);
+  line-height: var(--ft-line-normal);
+}
+
+.statusDisponivel,
+.statusOcupado {
+  padding: var(--ft-space-1) var(--ft-space-3);
+  border-radius: var(--ft-radius-pill);
+  font-size: var(--ft-font-size-xs);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.statusDisponivel {
+  background: rgba(21, 128, 61, 0.14);
+  color: var(--ft-success);
+}
+
+.statusOcupado {
+  background: var(--ft-accent-soft);
+  color: var(--ft-accent);
+}
+
+.acoes {
+  display: flex;
+  gap: var(--ft-space-2);
+  flex-wrap: wrap;
+}
+
+.associacao,
+.agendaLista {
+  margin-top: var(--ft-space-6);
+}
+
+.associacoesLista,
+.agendaLista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-3);
+}
+
+.associacoesLista {
+  margin-top: var(--ft-space-4);
+}
+
+.associacaoItem,
+.agendaItem {
+  padding: var(--ft-space-3);
+}
+
+.mensagemErro,
+.mensagemSucesso {
+  margin-bottom: var(--ft-space-4);
+  padding: var(--ft-space-3) var(--ft-space-4);
+  border-radius: var(--ft-radius-md);
+  font-size: var(--ft-font-size-sm);
+  font-weight: 800;
+}
+
+.mensagemErro {
+  background: rgba(220, 38, 38, 0.12);
+  color: var(--ft-danger);
+}
+
+.mensagemSucesso {
+  background: rgba(21, 128, 61, 0.14);
+  color: var(--ft-success);
+}
+
+.modalFundo {
+  position: fixed;
+  inset: 0;
+  padding: var(--ft-space-6);
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modalCalendario {
+  width: min(920px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: var(--ft-card-padding);
+  box-shadow: var(--ft-shadow-lg);
+}
+
+.modalIndicador {
+  width: min(850px, 95vw);
+  padding: var(--ft-card-padding);
+  box-shadow: var(--ft-shadow-lg);
+}
+
+.modalTopo,
+.controleMes {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--ft-space-4);
+  margin-bottom: var(--ft-space-5);
+}
+
+.modalTopo p {
+  margin: var(--ft-space-1) 0 0;
+  color: var(--ft-muted);
+}
+
+.legenda {
+  display: flex;
+  gap: var(--ft-space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--ft-space-3);
+}
+
+.legenda span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ft-space-2);
+}
+
+.bolinhaLivre,
+.bolinhaOcupado {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.bolinhaLivre {
+  background: var(--ft-success);
+}
+
+.bolinhaOcupado {
+  background: var(--ft-danger);
+}
+
+.calendarioGradeSemana,
+.calendarioGrade {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--ft-space-2);
+}
+
+.calendarioGradeSemana {
+  margin-bottom: var(--ft-space-2);
+}
+
+.calendarioGradeSemana strong {
+  text-align: center;
+  font-size: var(--ft-font-size-xs);
+}
+
+.diaLivre,
+.diaOcupado,
+.diaVazio {
+  min-height: 86px;
+  padding: var(--ft-space-3);
+  border-radius: var(--ft-radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ft-space-2);
+  font-size: var(--ft-font-size-xs);
+}
+
+.diaLivre {
+  background: rgba(21, 128, 61, 0.14);
+  border: 1px solid rgba(21, 128, 61, 0.28);
+  color: var(--ft-success);
+}
+
+.diaOcupado {
+  background: rgba(220, 38, 38, 0.12);
+  border: 1px solid rgba(220, 38, 38, 0.26);
+  color: var(--ft-danger);
+}
+
+.diaVazio {
+  background: transparent;
+  border: 1px dashed transparent;
+}
+
+.diaLivre strong,
+.diaOcupado strong {
+  color: var(--ft-text);
+  font-size: var(--ft-font-size-sm);
+}
+
+.diaLivre span,
+.diaOcupado span {
+  line-height: 1.35;
+}
+
+.tabelaIndicador {
+  width: 100%;
+  margin-top: var(--ft-space-5);
+  border-collapse: collapse;
+}
+
+.tabelaIndicador th,
+.tabelaIndicador td {
+  padding: var(--ft-space-3);
+  border: 1px solid var(--ft-border);
+  text-align: center;
+}
+
+.tabelaIndicador th {
+  background: var(--ft-surface-soft);
+  color: var(--ft-text);
+}
+
+@media (max-width: 1100px) {
+  .grade {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .main {
+    width: 100%;
+    padding: var(--ft-page-padding);
+  }
+
+  .topo,
+  .equipamentoTopo,
+  .associacaoItem,
+  .agendaItem,
+  .modalTopo,
+  .controleMes {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .acoes,
+  .botaoPrincipal,
+  .botaoSecundario,
+  .botaoPerigo,
+  .botaoCalendario,
+  .botaoIndicador,
+  .controleMes button,
+  .botaoFechar {
+    width: 100%;
+  }
+
+  .lista {
+    grid-template-columns: 1fr;
+  }
+
+  .modalFundo {
+    padding: var(--ft-space-3);
+    align-items: flex-start;
+  }
+
+  .modalCalendario {
+    max-height: calc(100vh - 24px);
+    overflow-x: auto;
+  }
+
+  .calendarioGradeSemana,
+  .calendarioGrade {
+    min-width: 620px;
+    gap: 5px;
+  }
+
+  .diaLivre,
+  .diaOcupado,
+  .diaVazio {
+    min-height: 70px;
+    padding: var(--ft-space-2);
+  }
+}

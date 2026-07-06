@@ -1,27 +1,27 @@
-# TITULO DO PROJETO
+# FRAME TECH
 
+---
+**Mateus Marçal Ribas Marques, marcalribas315@gmail.com**
 
-**Nome completo do Aluno 1, email do aluno 1**
+**Bruno Henrique de Aguiar Xavier, brunohenriquexavier99@gmail.com**
 
-**Nome completo do Aluno 2, email do aluno 2**
+**Gustavo Paulino Cicero, gugupaulino123@gmail.com**
 
-**Nome completo do Aluno 3, email do aluno 3**
+**Arthur Monserrat Souza, arthurmonserrat6@gmail.com**
 
-**Nome completo do Aluno 4, email do aluno 4**
+**Lucas do Carmo Braz, Luiopsaga@gmail.com**
 
-**Nome completo do Aluno 5, email do aluno 5**
-
-**Nome completo do Aluno 6, email do aluno 6**
+**Gabriel de Sousa Carvalho Ferreira, gabriel.scferreira@hotmail.com**
 
 ---
 
 Professores:
 
-** Prof. Nome do Prof 1 **
+**Lucca Soares de Paiva Lacerda**
 
-** Prof. Nome do Prof 2 **
+**Michelle Hanne Soares de Andrade**
 
-** Prof. Nome do Prof 3 **
+**Luiz Carlos da Silva**
 
 ---
 
@@ -31,67 +31,109 @@ _Instituto de Informática e Ciências Exatas – Pontifícia Universidade Cató
 
 ---
 
-_**Resumo**. Escrever aqui o resumo. O resumo deve contextualizar rapidamente o trabalho, descrever seu objetivo e, ao final, 
-mostrar algum resultado relevante do trabalho (até 10 linhas)._
+O projeto propõe o desenvolvimento de um sistema de gestão para empresas do setor audiovisual, com o objetivo de centralizar e organizar todos os processos em uma única plataforma. A solução busca substituir métodos manuais e ferramentas dispersas por uma gestão automatizada, integrando atividades como atendimento ao cliente, agendamento, organização de equipes, controle de equipamentos e acompanhamento de serviços. Com isso, pretende-se reduzir erros, evitar conflitos de horários e aumentar a eficiência e o profissionalismo na execução dos projetos.
 
 ---
 
 
 ## 1. Introdução
-
-_Apresente uma frase introdutória definindo o que será apresentado._
-
+---
+Transformamos a gestão do seu projeto em algo simples e eficiente.
+---
 ### 1.1 Contextualização
+O setor audiovisual vem crescendo nos últimos anos, aumentando a demanda por uma gestão mais organizada e eficiente dos projetos. Nesse contexto, a comunicação e a gestão dos processos audiovisuais envolvem diversas etapas, como contato com o cliente, planejamento, organização de equipes, controle de equipamentos e cumprimento de prazos.
 
-_Na **contextualização**, o aluno deve dizer do que se trata o trabalho, em que área ou contexto se insere.
-A **contextualização** deve ser desenvolvida de algo mais genérico para algo mais específico. 
-A citação de pesquisas quantitativas é bem aceita aqui (corretamente referenciadas)._
+No entanto, muitos desses processos ainda são realizados de forma manual ou com o uso de ferramentas não integradas, o que dificulta a comunicação entre os envolvidos e o acompanhamento das atividades. Diante disso, torna-se necessária a melhoria da organização da empresa, evitando conflitos de horários, reduzindo erros operacionais e tornando o processo de gestão mais eficiente e profissional.
 
 ### 1.2 Problema
 
-_Em seguida o aluno deve caminhar a contextualização para descrever o **problema** que o trabalho trata. 
-O **problema** pode ser algo vivido em uma empresa específica. Neste caso, o aluno deve rapidamente apresentar 
-o cenário de problema da empresa. A empresa só deve ser citada explicitamente se o aluno tiver autorização 
-para tal._
+Muitas empresas de produção audiovisual enfrentam dificuldades na organização de suas atividades, principalmente devido ao uso de processos manuais e descentralizados. A gestão de agendamentos, clientes, equipes e equipamentos costuma ser feita de forma pouco integrada, o que aumenta as chances de erros.
+
+Essa forma de trabalho pode gerar perda de informações, falta de acerto nos projetos e dificuldades no controle das atividades, comprometendo a eficiência e a qualidade dos serviços prestados.
 
 ### 1.3 Objetivo geral
-
-_O aluno deve escrever um pequeno parágrafo ou frase com o **objetivo geral** do trabalho. 
-O objetivo deve ser bem direto, específico e definido com verbos de ação (elaborar, propor, avaliar, comparar, desenvolver, etc.). No caso específico deste projeto, o objetivo deste trabalho é desenvolver um sistema para automação de processos para um problema específico._
+Desenvolver um sistema de gestão para empresas de produção audiovisual que centralize e organize os processos em uma única plataforma, atuando como uma ponte entre o primeiro contato com o cliente e a entrega final do serviço, além de gerir a parte dos profissionais envolvidos, visando melhorar a eficiência, reduzir erros operacionais e facilitar o acompanhamento das atividades.
 
 #### 1.3.1 Objetivos específicos
 
-_Apresente também alguns (pelo menos 4) **objetivos específicos** dependendo de onde você vai querer 
-concentrar sua prática investigativa, ou como você irá aprofundar seu trabalho._
+
+
+Registrar e gerenciar clientes.
+
+Registrar requisitos junto ao cliente.
+
+Controlar o agendamento de eventos e serviços.
+
+Registrar e gerenciar agendas internas e externas.
+
+Organizar a equipe responsável por cada projeto.
+
+Gerenciar a reserva e devolução de equipamentos.
+
+Acompanhar pagamentos e serviços realizados.
+---
 
 ### 1.4 Justificativas
+---
 
-_Mostre também as **justificativas** para o 
-desenvolvimento do seu trabalho e, caso deseje, destaque alguma contribuição do trabalho._
+O desenvolvimento deste projeto se justifica pela necessidade de melhorar a organização dos processos em empresas do setor audiovisual, que frequentemente utilizam métodos manuais ou ferramentas não integradas para gerenciar suas atividades.
+
+Como diferencial, a proposta apresenta uma gestão automatizada de todos os processos, permitindo maior integração, controle e eficiência nas atividades, desde o contato com o cliente até a execução e finalização dos serviços.
 
 ## 2. Participantes do processo
 
-_Apresente aqui os perfis dos usuários-chave do sistema. Diversas são as informações que podem ser relevantes para a definição dos perfis dos usuários, tais como idade, gênero, aspectos culturais, nível de educação, entre outros. A pesquisa de mercado pode ser uma ferramenta poderosa para se identificar e caracterizar os perfis de usuários. Apresente claramente o papel a ser desempenhado por cada usuário._
+Cliente
+- Faz cadastro
+- Faz orçamento e solicitação de serviço
+- Acompanha o status do serviço
+  
+Administrador
+- Faz escala
+- Gere agendas
+- Gere equipamentos
+
+Prestador de serviços
+- Aceitam propostas de serviços
+- Consultam agenda
 
 ## 3. Modelagem do processo de negócio
 
 ### 3.1. Análise da situação atual
 
-_Apresente uma descrição textual de como os sistemas atuais resolvem o problema que seu projeto se propõe a resolver. Caso sua proposta seja inovadora e não existam processos claramente definidos, **apresente como as tarefas que o seu sistema pretende implementar são executadas atualmente**, mesmo que não se utilize tecnologia computacional._
+Atualmente, a gestão de projetos audiovisuais é realizada por meio de ferramentas genéricas, como planilhas, aplicativos de mensagens e softwares de gestão não especializados.
+Esses sistemas permitem organizar tarefas, prazos e equipes, porém de forma não integrada, exigindo o uso de múltiplas plataformas para controlar todas as etapas da produção. 
+Além disso, muitas dessas tarefas também são executadas de forma manual, por meio de anotações, trocas informais de mensagens e organização individual dos envolvidos, o que pode gerar desorganização e perda de informações.
+Assim, embora resolvam parcialmente o problema, essas soluções não atendem de forma completa e centralizada às demandas específicas do setor audiovisual.
+
+Como solução, propõe-se o desenvolvimento de uma plataforma que centralize a gestão de projetos audiovisuais,
+integrando organização de tarefas, controle de prazos, comunicação e gerenciamento das etapas de produção em um único ambiente.
+
 
 ### 3.2. Descrição geral da proposta de solução
 
-_Apresente aqui uma descrição da sua proposta abordando seus limites e suas ligações com as estratégias do negócio e os objetivos geral e específicos do projeto. Apresente aqui as oportunidades de melhorias._
+A FrameTech é uma plataforma de gestão voltada ao setor audiovisual, criada para facilitar e automatizar processos que ainda são realizados de forma manual. A proposta é conectar todo o fluxo de trabalho, atuando como uma ponte entre o cliente e o prestador de serviços, desde o primeiro contato até o fechamento do contrato e a entrega final.
+
+A plataforma realiza a gestão tanto do lado do cliente quanto do profissional, organizando etapas como preparação de equipamentos, locação, controle de agendas (internas e externas) e execução do serviço.
+
+A solução está alinhada com a necessidade de organizar melhor os processos do negócio, trazendo mais controle, eficiência e praticidade no dia a dia, além de auxiliar no acompanhamento das atividades e na tomada de decisões.
+
+As melhorias nos processos incluem uma melhor organização por meio de diferentes tipos de perfis de usuários, gestão automatizada de agendas e monitoramento de equipamentos, garantindo maior controle e eficiência na execução dos projetos.
 
 ### 3.3. Modelagem dos processos
 
-[PROCESSO 1 - Nome do Processo](processo-1-nome-do-processo.md "Detalhamento do Processo 1.")
 
-[PROCESSO 2 - Nome do Processo](processo-2-nome-do-processo.md "Detalhamento do Processo 2.")
 
-[PROCESSO 3 - Nome do Processo](processo-3-nome-do-processo.md "Detalhamento do Processo 3.")
+[PROCESSO 1 - Gestão do Cliente](processo1-gestao-cliente.md "Detalhamento do Processo 1.")
 
-[PROCESSO 4 - Nome do Processo](processo-4-nome-do-processo.md "Detalhamento do Processo 4.")
+
+[PROCESSO 2 - Gestão dos Profissionais de serviço](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti2-3740100-frametech/blob/main/docs/processo-2-Gestão%20de%20Profissionais.md)
+
+[PROCESSO 3 - Solicitação de eventos](processo-3-Solicitação-de-eventos.md "Detalhamento do Processo 3.")
+
+[PROCESSO 4 - Gestão de Eventos confirmados](processo-4-Gestão-de-eventos-confirmados.md "Detalhamento do Processo 4.")
+
+[PROCESSO 5 - Gestão de equipamentos](processo-5-Gestão-de-equipamentos.md)
+
 
 ## 4. Projeto da solução
 
@@ -114,8 +156,9 @@ _A sessão a seguir apresenta a descrição do produto de software desenvolvido.
 [Documentação da interface do sistema](interface.md)
 
 ## 7. Conclusão
+O desenvolvimento do FrameTech permitiu aplicar, na prática, conhecimentos adquiridos ao longo do curso, envolvendo tecnologias de front-end, back-end e banco de dados. Durante o projeto, foi possível compreender todas as etapas do desenvolvimento de software, desde o levantamento dos requisitos até a implementação, integração e testes das funcionalidades.
 
-_Apresente aqui a conclusão do seu trabalho. Deve ser apresentada aqui uma discussão dos resultados obtidos no trabalho, local em que se verifica as observações pessoais de cada aluno. Essa seção poderá também apresentar sugestões de novas linhas de estudo._
+Os resultados obtidos demonstram que o sistema atende aos objetivos propostos, oferecendo uma plataforma funcional para o gerenciamento de projetos, tarefas e equipes. Além disso, o desenvolvimento proporcionou experiência com integração entre aplicações, organização de código, versionamento e resolução de problemas encontrados durante a implementação.
 
 # REFERÊNCIAS
 
@@ -154,7 +197,6 @@ _Atualizar os links e adicionar novos links para que a estrutura do código este
 
 
 [Slides da apresentação final](presentations/)
-
 
 [Vídeo da apresentação final](video/)
 

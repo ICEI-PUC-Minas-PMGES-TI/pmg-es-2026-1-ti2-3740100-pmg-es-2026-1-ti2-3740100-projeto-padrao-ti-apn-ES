@@ -1,0 +1,123 @@
+.sidebar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: var(--ft-header-size);
+  background-color: var(--ft-surface-soft);
+  border-bottom: 1px solid var(--ft-border);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--ft-space-3);
+  padding: var(--ft-space-2) var(--ft-space-4);
+  font-family: var(--ft-font-sans);
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0 10%;
+}
+
+.logoImage {
+  width: 120%;
+  max-width: 120px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* --- Controle de visibilidade padrão (Modo Claro) --- */
+.logoClara {
+  display: block;
+}
+
+.logoEscura {
+  display: none;
+}
+
+/* --- Alternância para Modo Escuro global --- */
+:global(.dark) .logoClara,
+:global(.dark-theme) .logoClara,
+:global([data-theme="dark"]) .logoClara {
+  display: none;
+}
+
+:global(.dark) .logoEscura,
+:global(.dark-theme) .logoEscura,
+:global([data-theme="dark"]) .logoEscura {
+  display: block;
+}
+
+.navGroup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ft-space-2);
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.navGroup::-webkit-scrollbar {
+  display: none;
+}
+
+.iconButton,
+.profileIcon {
+  width: 34px;
+  height: 34px;
+  min-height: 34px;
+  border: none;
+  border-radius: var(--ft-radius-sm);
+  background: transparent;
+  color: var(--ft-muted);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.iconButton:hover,
+.profileIcon:hover,
+.active {
+  background-color: var(--ft-accent-soft);
+  color: var(--ft-accent);
+}
+
+.iconButton:hover,
+.profileIcon:hover {
+  transform: translateY(-1px);
+}
+
+.profileIcon {
+  color: var(--ft-muted);
+}
+
+@media (min-width: 768px) {
+  .sidebar {
+    width: var(--ft-header-size);
+    min-width: var(--ft-header-size);
+    min-height: 100vh;
+    height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    justify-items: center;
+    align-items: center;
+    gap: var(--ft-space-6);
+    padding: var(--ft-space-6) 0;
+    border-right: 1px solid var(--ft-border);
+    border-bottom: none;
+  }
+
+  .navGroup {
+    flex-direction: column;
+    gap: var(--ft-space-3);
+  }
+}
